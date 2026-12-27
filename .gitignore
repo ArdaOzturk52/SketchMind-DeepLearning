@@ -1,0 +1,11 @@
+raw/
+pilot/
+full/
+__pycache__/
+.env*
+*.pt
+*.npz
+*.ndjson
+.ipynb_checkpoints/
+.venv/
+*.zip
