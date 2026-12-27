@@ -1,0 +1,139 @@
+{
+  "computer": {
+    "precision": 0.886,
+    "recall": 0.886,
+    "f1-score": 0.886,
+    "support": 500.0
+  },
+  "cell phone": {
+    "precision": 0.8977505112474438,
+    "recall": 0.878,
+    "f1-score": 0.8877654196157735,
+    "support": 500.0
+  },
+  "book": {
+    "precision": 0.8281853281853282,
+    "recall": 0.858,
+    "f1-score": 0.8428290766208252,
+    "support": 500.0
+  },
+  "calendar": {
+    "precision": 0.8639308855291576,
+    "recall": 0.8,
+    "f1-score": 0.8307372793354102,
+    "support": 500.0
+  },
+  "circle": {
+    "precision": 0.8783783783783784,
+    "recall": 0.91,
+    "f1-score": 0.8939096267190569,
+    "support": 500.0
+  },
+  "moon": {
+    "precision": 0.8656716417910447,
+    "recall": 0.812,
+    "f1-score": 0.8379772961816305,
+    "support": 500.0
+  },
+  "house": {
+    "precision": 0.9090909090909091,
+    "recall": 0.9,
+    "f1-score": 0.9045226130653267,
+    "support": 500.0
+  },
+  "tree": {
+    "precision": 0.9292730844793713,
+    "recall": 0.946,
+    "f1-score": 0.9375619425173439,
+    "support": 500.0
+  },
+  "cloud": {
+    "precision": 0.8975791433891993,
+    "recall": 0.964,
+    "f1-score": 0.9296046287367405,
+    "support": 500.0
+  },
+  "sun": {
+    "precision": 0.9281553398058252,
+    "recall": 0.956,
+    "f1-score": 0.941871921182266,
+    "support": 500.0
+  },
+  "light bulb": {
+    "precision": 0.9046610169491526,
+    "recall": 0.854,
+    "f1-score": 0.8786008230452675,
+    "support": 500.0
+  },
+  "key": {
+    "precision": 0.8229571984435797,
+    "recall": 0.846,
+    "f1-score": 0.834319526627219,
+    "support": 500.0
+  },
+  "envelope": {
+    "precision": 0.9311023622047244,
+    "recall": 0.946,
+    "f1-score": 0.9384920634920635,
+    "support": 500.0
+  },
+  "clock": {
+    "precision": 0.9550102249488752,
+    "recall": 0.934,
+    "f1-score": 0.9443882709807887,
+    "support": 500.0
+  },
+  "triangle": {
+    "precision": 0.9451219512195121,
+    "recall": 0.93,
+    "f1-score": 0.9375,
+    "support": 500.0
+  },
+  "square": {
+    "precision": 0.9517819706498952,
+    "recall": 0.908,
+    "f1-score": 0.9293756397134084,
+    "support": 500.0
+  },
+  "star": {
+    "precision": 0.9094412331406551,
+    "recall": 0.944,
+    "f1-score": 0.9263984298331698,
+    "support": 500.0
+  },
+  "camera": {
+    "precision": 0.90748031496063,
+    "recall": 0.922,
+    "f1-score": 0.9146825396825397,
+    "support": 500.0
+  },
+  "headphones": {
+    "precision": 0.90234375,
+    "recall": 0.924,
+    "f1-score": 0.9130434782608695,
+    "support": 500.0
+  },
+  "keyboard": {
+    "precision": 0.8709677419354839,
+    "recall": 0.864,
+    "f1-score": 0.8674698795180723,
+    "support": 500.0
+  },
+  "accuracy": 0.8991,
+  "macro avg": {
+    "precision": 0.8992441493174581,
+    "recall": 0.8991,
+    "f1-score": 0.8988525227563888,
+    "support": 10000.0
+  },
+  "weighted avg": {
+    "precision": 0.8992441493174583,
+    "recall": 0.8991,
+    "f1-score": 0.8988525227563887,
+    "support": 10000.0
+  },
+  "loss": 0.3606891662597656,
+  "seconds": 78.58719810599985,
+  "parameters": 54420,
+  "best_epoch": 25
+}

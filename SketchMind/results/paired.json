@@ -1,0 +1,33 @@
+{
+  "wins": 232,
+  "losses": 174,
+  "both": 9058,
+  "neither": 536,
+  "p": 0.004611962298940607,
+  "ci_pp": [
+    0.18806285072992127,
+    0.9719371492700788
+  ],
+  "delta": {
+    "computer": 6,
+    "cell phone": 5,
+    "book": 6,
+    "calendar": 3,
+    "circle": 5,
+    "moon": -8,
+    "house": -7,
+    "tree": -13,
+    "cloud": -1,
+    "sun": 45,
+    "light bulb": -10,
+    "key": 7,
+    "envelope": 0,
+    "clock": 28,
+    "triangle": -5,
+    "square": 1,
+    "star": -7,
+    "camera": 3,
+    "headphones": -2,
+    "keyboard": 2
+  }
+}
